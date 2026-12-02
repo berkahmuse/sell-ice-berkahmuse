@@ -1,7 +1,7 @@
 # Sell Ice to a Penguin in One Line
 
-![Rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/berkahmuse/rank.svg)
-![Reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/berkahmuse/reward.svg)
+![Rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/berkahmuse/sell-ice-berkahmuse/rank.svg)
+![Reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/berkahmuse/sell-ice-berkahmuse/reward.svg)
 
 Entry for the make.fun bounty **[Sell Ice to a Penguin in One Line](https://make.fun/c/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)** — one line, at most 199 characters, that sells ice to a penguin.
 
